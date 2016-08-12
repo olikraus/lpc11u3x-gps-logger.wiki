@@ -11,7 +11,7 @@ From left to right:
 
  - eHaJo Board LPC11U35: [Pinout Description](http://dokuwiki.ehajo.de/_detail/bausaetze:lpc11u35_breakout.png?id=bausaetze%3Alpc11u35-breakoutboard) [Schematic](http://dokuwiki.ehajo.de/_media/bausaetze:lpc-breakout_002-standard.pdf)
  - Mini GPS Module w/ Antenna PA6H/Ladybird-1 (MTK3339 Chipset):  [Datasheet](https://cdn-shop.adafruit.com/datasheets/GlobalTop-FGPMMOPA6H-Datasheet-V0A.pdf), [Command Set](http://www.adafruit.com/datasheets/PMTK_A11.pdf)
- - UBlox PAM-7Q-0 GPS-Modul: [Datasheet](https://www.u-blox.com/sites/default/files/PAM-7Q_DataSheet_%28UBX-13002455%29.pdf) [u-blox-7 protocol specification](https://www.u-blox.com/sites/default/files/products/documents/u-blox7-V14_ReceiverDescrProtSpec_%28GPS.G7-SW-12001%29_Public.pdf)
+ - UBlox PAM-7Q-0 GPS-Modul: [Datasheet](https://www.u-blox.com/sites/default/files/PAM-7Q_DataSheet_%28UBX-13002455%29.pdf), [u-blox-7 protocol specification](https://www.u-blox.com/sites/default/files/products/documents/u-blox7-V14_ReceiverDescrProtSpec_%28GPS.G7-SW-12001%29_Public.pdf)
  - VK2828U7G5LF GPS Module: [Datasheet](https://github.com/CainZ/V.KEL-GPS/blob/master/VK2828U7G5LF%20Data%20Sheet%2020150902.pdf)
 
 All GPS modules include the antenna. VK2828U7G5LF comes with a fitting cable .
