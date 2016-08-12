@@ -9,5 +9,5 @@ Today I received several components, which might or might not be used.
 
 From left to right:
 
- - eHaJo Board LPC11U35: [http://dokuwiki.ehajo.de/_detail/bausaetze:lpc11u35_breakout.png?id=bausaetze%3Alpc11u35-breakoutboard](Pinout Description) 
+ - eHaJo Board LPC11U35: [Pinout Description](http://dokuwiki.ehajo.de/_detail/bausaetze:lpc11u35_breakout.png?id=bausaetze%3Alpc11u35-breakoutboard) 
  
