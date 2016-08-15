@@ -3,6 +3,8 @@ This file contains unsorted information and ideas.
 
 # Components
 
+## 12 Aug 16
+
 ![img/ehajo_board_and_3x_gps_module.jpg](img/ehajo_board_and_3x_gps_module.jpg)
 
 Today I received several components, which might or might not be used.
@@ -16,4 +18,6 @@ From left to right:
 
 All GPS modules include the antenna. VK2828U7G5LF comes with a fitting cable .
 
- 
+# 15 Aug 16
+
+Received another GPS receiver with external antenna and backup battery: Ublox NEO-6M GPS Module
