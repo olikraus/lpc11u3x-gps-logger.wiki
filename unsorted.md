@@ -21,3 +21,8 @@ All GPS modules include the antenna. VK2828U7G5LF comes with a fitting cable .
 # 15 Aug 16
 
 Received another GPS receiver with external antenna and backup battery: Ublox NEO-6M GPS Module
+
+# GPX file format
+
+[http://www.topografix.com/gpx/1/1/](http://www.topografix.com/gpx/1/1/)
+[https://en.wikipedia.org/wiki/GPSBabel](https://en.wikipedia.org/wiki/GPSBabel)
