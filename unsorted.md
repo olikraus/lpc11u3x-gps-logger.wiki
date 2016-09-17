@@ -27,3 +27,12 @@ Received another GPS receiver with external antenna and backup battery: Ublox NE
 
 [http://www.topografix.com/gpx/1/1/](http://www.topografix.com/gpx/1/1/)
 [https://en.wikipedia.org/wiki/GPSBabel](https://en.wikipedia.org/wiki/GPSBabel)
+
+# Format SD Card under Ubuntu
+
+{{{
+sudo parted /dev/sdc mklabel msdos
+sudo parted /dev/sdc 'mkpart primary fat32 1MB -1MB'
+lsblk  # to find /dev/sdc1
+sudo mkfs.vfat -F 32 /dev/sdc1 
+}}}
