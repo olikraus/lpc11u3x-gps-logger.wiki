@@ -30,9 +30,9 @@ Received another GPS receiver with external antenna and backup battery: Ublox NE
 
 # Format SD Card under Ubuntu
 
-{{{
+```
 sudo parted /dev/sdc mklabel msdos
 sudo parted /dev/sdc 'mkpart primary fat32 1MB -1MB'
 lsblk  # to find /dev/sdc1
-sudo mkfs.vfat -F 32 /dev/sdc1 
-}}}
+sudo mkfs -t vfat -n MSDOS -F 32 /dev/sdb1
+```
